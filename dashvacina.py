@@ -18,7 +18,7 @@ filtro=df.query('location=="BRAZIL" or location =="INDIA" or location =="UNITED 
 fig2=px.pie(filtro,values='people_fully_vaccinated', names ='location',title='Pessoas Totalmente Vacinadas')
 
 filtro2=df.query('location == "ASIA" or location == "CHINA"')
-fig3 = px.histogram(filtro2,x='date', y='daily_vaccinations',color='location', title = 'Comparativo de pessoas diariamente vacinadas', nbins=52)
+fig3 = px.histogram(filtro2,x='date', y='daily_vaccinations',color='location', title = 'Comparativo de pessoas diariamente vacinadas',barmode="group", text_auto=True, nbins=52)
 
 st.plotly_chart(fig1,use_container_width=True)
 st.plotly_chart(fig2,use_container_width=True)
